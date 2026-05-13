@@ -1,0 +1,21 @@
+# Model weights, adapters, checkpoints
+model/
+gemma4_ihl_cb_model/
+graph_dataset_v4/models/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Slurm logs
+logs/
+graph_dataset_v4/logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+.env
+*.swp

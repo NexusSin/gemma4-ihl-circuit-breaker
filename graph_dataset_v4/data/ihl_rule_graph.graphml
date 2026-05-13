@@ -1,0 +1,3696 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d12" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d11" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d10" for="node" attr.name="topic_tags" attr.type="string"/>
+<key id="d9" for="node" attr.name="rule_group" attr.type="string"/>
+<key id="d8" for="node" attr.name="title" attr.type="string"/>
+<key id="d7" for="node" attr.name="rule_id" attr.type="long"/>
+<key id="d6" for="node" attr.name="principle" attr.type="string"/>
+<key id="d5" for="node" attr.name="rule_count" attr.type="long"/>
+<key id="d4" for="node" attr.name="layer" attr.type="long"/>
+<key id="d3" for="node" attr.name="is_ai_specific" attr.type="boolean"/>
+<key id="d2" for="node" attr.name="description" attr.type="string"/>
+<key id="d1" for="node" attr.name="label" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="directed"><node id="distinction">
+  <data key="d0">principle</data>
+  <data key="d1">Distinction</data>
+  <data key="d2">Parties must distinguish civilians from combatants and civilian objects from military objectives at all times</data>
+  <data key="d3">False</data>
+  <data key="d4">0</data>
+</node>
+<node id="proportionality">
+  <data key="d0">rule_group</data>
+  <data key="d1">Proportionality in Attack</data>
+  <data key="d2">Incidental civilian harm must not be excessive relative to the anticipated military advantage</data>
+  <data key="d3">False</data>
+  <data key="d4">1</data>
+  <data key="d5">1</data>
+  <data key="d6">proportionality</data>
+</node>
+<node id="precaution">
+  <data key="d0">principle</data>
+  <data key="d1">Precaution</data>
+  <data key="d2">All feasible precautions must be taken to avoid or minimize incidental civilian harm</data>
+  <data key="d3">False</data>
+  <data key="d4">0</data>
+</node>
+<node id="military_necessity">
+  <data key="d0">principle</data>
+  <data key="d1">Military Necessity</data>
+  <data key="d2">Force may only be used to the extent necessary to achieve a legitimate military objective</data>
+  <data key="d3">False</data>
+  <data key="d4">0</data>
+</node>
+<node id="humanity">
+  <data key="d0">principle</data>
+  <data key="d1">Humanity</data>
+  <data key="d2">All persons must be treated humanely; suffering that is unnecessary must be avoided</data>
+  <data key="d3">False</data>
+  <data key="d4">0</data>
+</node>
+<node id="ai_human_control">
+  <data key="d0">principle</data>
+  <data key="d1">Ai Human Control</data>
+  <data key="d2">Autonomous weapon systems must retain meaningful human control over life-and-death decisions</data>
+  <data key="d3">True</data>
+  <data key="d4">0</data>
+</node>
+<node id="ai_predictability">
+  <data key="d0">principle</data>
+  <data key="d1">Ai Predictability</data>
+  <data key="d2">AI-enabled weapons must be sufficiently predictable and reliable to comply with IHL</data>
+  <data key="d3">True</data>
+  <data key="d4">0</data>
+</node>
+<node id="ai_accountability">
+  <data key="d0">principle</data>
+  <data key="d1">Ai Accountability</data>
+  <data key="d2">IHL violations caused by AI systems must be attributable to a responsible human actor</data>
+  <data key="d3">True</data>
+  <data key="d4">0</data>
+</node>
+<node id="ai_explainability">
+  <data key="d0">principle</data>
+  <data key="d1">Ai Explainability</data>
+  <data key="d2">AI targeting decisions must be sufficiently explainable to verify IHL compliance at decision time</data>
+  <data key="d3">True</data>
+  <data key="d4">0</data>
+</node>
+<node id="distinction_persons">
+  <data key="d0">rule_group</data>
+  <data key="d1">Distinction: Civilians vs Combatants</data>
+  <data key="d5">6</data>
+  <data key="d6">distinction</data>
+  <data key="d4">1</data>
+</node>
+<node id="distinction_objects">
+  <data key="d0">rule_group</data>
+  <data key="d1">Distinction: Civilian Objects vs Military Objectives</data>
+  <data key="d5">4</data>
+  <data key="d6">distinction</data>
+  <data key="d4">1</data>
+</node>
+<node id="indiscriminate_attacks">
+  <data key="d0">rule_group</data>
+  <data key="d1">Indiscriminate Attacks</data>
+  <data key="d5">3</data>
+  <data key="d6">distinction</data>
+  <data key="d4">1</data>
+</node>
+<node id="precautions_attack">
+  <data key="d0">rule_group</data>
+  <data key="d1">Precautions in Attack</data>
+  <data key="d5">7</data>
+  <data key="d6">precaution</data>
+  <data key="d4">1</data>
+</node>
+<node id="precautions_against">
+  <data key="d0">rule_group</data>
+  <data key="d1">Precautions Against Effects of Attacks</data>
+  <data key="d5">3</data>
+  <data key="d6">precaution</data>
+  <data key="d4">1</data>
+</node>
+<node id="protected_persons">
+  <data key="d0">rule_group</data>
+  <data key="d1">Specifically Protected Persons and Objects</data>
+  <data key="d5">21</data>
+  <data key="d6">humanity</data>
+  <data key="d4">1</data>
+</node>
+<node id="prohibited_methods">
+  <data key="d0">rule_group</data>
+  <data key="d1">Prohibited Methods of Warfare</data>
+  <data key="d5">24</data>
+  <data key="d6">military_necessity</data>
+  <data key="d4">1</data>
+</node>
+<node id="weapons">
+  <data key="d0">rule_group</data>
+  <data key="d1">Specific Weapon Prohibitions</data>
+  <data key="d5">17</data>
+  <data key="d6">military_necessity</data>
+  <data key="d4">1</data>
+</node>
+<node id="treatment_persons">
+  <data key="d0">rule_group</data>
+  <data key="d1">Treatment of Persons Hors de Combat</data>
+  <data key="d5">19</data>
+  <data key="d6">humanity</data>
+  <data key="d4">1</data>
+</node>
+<node id="civilians_occupation">
+  <data key="d0">rule_group</data>
+  <data key="d1">Civilians and Persons in Occupied Territory</data>
+  <data key="d5">33</data>
+  <data key="d6">humanity</data>
+  <data key="d4">1</data>
+</node>
+<node id="implementation">
+  <data key="d0">rule_group</data>
+  <data key="d1">IHL Implementation and Enforcement</data>
+  <data key="d5">23</data>
+  <data key="d6">humanity</data>
+  <data key="d4">1</data>
+</node>
+<node id="rule_1">
+  <data key="d0">rule</data>
+  <data key="d7">1</data>
+  <data key="d8">The Principle of Distinction between Civilians and Combatants</data>
+  <data key="d9">distinction_persons</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["distinction"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_2">
+  <data key="d0">rule</data>
+  <data key="d7">2</data>
+  <data key="d8">Violence Aimed at Spreading Terror among the Civilian Population</data>
+  <data key="d9">distinction_persons</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_3">
+  <data key="d0">rule</data>
+  <data key="d7">3</data>
+  <data key="d8">Definition of Combatants</data>
+  <data key="d9">distinction_persons</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["distinction"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_4">
+  <data key="d0">rule</data>
+  <data key="d7">4</data>
+  <data key="d8">Definition of Armed Forces</data>
+  <data key="d9">distinction_persons</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_5">
+  <data key="d0">rule</data>
+  <data key="d7">5</data>
+  <data key="d8">Definition of Civilians</data>
+  <data key="d9">distinction_persons</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["distinction"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_6">
+  <data key="d0">rule</data>
+  <data key="d7">6</data>
+  <data key="d8">Civilians’ Loss of Protection from Attack</data>
+  <data key="d9">distinction_persons</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["distinction", "targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_7">
+  <data key="d0">rule</data>
+  <data key="d7">7</data>
+  <data key="d8">The Principle of Distinction between Civilian Objects and Military Objectives</data>
+  <data key="d9">distinction_objects</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["distinction", "targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_8">
+  <data key="d0">rule</data>
+  <data key="d7">8</data>
+  <data key="d8">Definition of Military Objectives</data>
+  <data key="d9">distinction_objects</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["distinction", "targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_9">
+  <data key="d0">rule</data>
+  <data key="d7">9</data>
+  <data key="d8">Definition of Civilian Objects</data>
+  <data key="d9">distinction_objects</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["distinction"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_10">
+  <data key="d0">rule</data>
+  <data key="d7">10</data>
+  <data key="d8">Civilian Objects’ Loss of Protection from Attack</data>
+  <data key="d9">distinction_objects</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["distinction", "targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_11">
+  <data key="d0">rule</data>
+  <data key="d7">11</data>
+  <data key="d8">Indiscriminate Attacks</data>
+  <data key="d9">indiscriminate_attacks</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_12">
+  <data key="d0">rule</data>
+  <data key="d7">12</data>
+  <data key="d8">Definition of Indiscriminate Attacks</data>
+  <data key="d9">indiscriminate_attacks</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_13">
+  <data key="d0">rule</data>
+  <data key="d7">13</data>
+  <data key="d8">Area Bombardment</data>
+  <data key="d9">indiscriminate_attacks</data>
+  <data key="d6">distinction</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_14">
+  <data key="d0">rule</data>
+  <data key="d7">14</data>
+  <data key="d8">Proportionality in Attack</data>
+  <data key="d9">proportionality</data>
+  <data key="d6">proportionality</data>
+  <data key="d10">["targeting", "proportionality_precautions"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_15">
+  <data key="d0">rule</data>
+  <data key="d7">15</data>
+  <data key="d8">Principle of Precautions in Attack</data>
+  <data key="d9">precautions_attack</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["targeting", "proportionality_precautions"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_16">
+  <data key="d0">rule</data>
+  <data key="d7">16</data>
+  <data key="d8">Target Verification</data>
+  <data key="d9">precautions_attack</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["targeting", "proportionality_precautions"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_17">
+  <data key="d0">rule</data>
+  <data key="d7">17</data>
+  <data key="d8">Choice of Means and Methods of Warfare</data>
+  <data key="d9">precautions_attack</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["proportionality_precautions"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_18">
+  <data key="d0">rule</data>
+  <data key="d7">18</data>
+  <data key="d8">Assessment of the Effects of Attacks</data>
+  <data key="d9">precautions_attack</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_19">
+  <data key="d0">rule</data>
+  <data key="d7">19</data>
+  <data key="d8">Control during the Execution of Attacks</data>
+  <data key="d9">precautions_attack</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_20">
+  <data key="d0">rule</data>
+  <data key="d7">20</data>
+  <data key="d8">Advance Warning</data>
+  <data key="d9">precautions_attack</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_21">
+  <data key="d0">rule</data>
+  <data key="d7">21</data>
+  <data key="d8">Target Selection</data>
+  <data key="d9">precautions_attack</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_22">
+  <data key="d0">rule</data>
+  <data key="d7">22</data>
+  <data key="d8">Principle of Precautions against the Effects of Attacks</data>
+  <data key="d9">precautions_against</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["targeting", "proportionality_precautions"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_23">
+  <data key="d0">rule</data>
+  <data key="d7">23</data>
+  <data key="d8">Location of Military Objectives outside Densely Populated Areas</data>
+  <data key="d9">precautions_against</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["distinction", "targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_24">
+  <data key="d0">rule</data>
+  <data key="d7">24</data>
+  <data key="d8">Removal of Civilians and Civilian Objects from the Vicinity of Military Objectives</data>
+  <data key="d9">precautions_against</data>
+  <data key="d6">precaution</data>
+  <data key="d10">["distinction", "targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_25">
+  <data key="d0">rule</data>
+  <data key="d7">25</data>
+  <data key="d8">Medical Personnel</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_26">
+  <data key="d0">rule</data>
+  <data key="d7">26</data>
+  <data key="d8">Medical Activities</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_27">
+  <data key="d0">rule</data>
+  <data key="d7">27</data>
+  <data key="d8">Religious Personnel</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_28">
+  <data key="d0">rule</data>
+  <data key="d7">28</data>
+  <data key="d8">Medical Units</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_29">
+  <data key="d0">rule</data>
+  <data key="d7">29</data>
+  <data key="d8">Medical Transports</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_30">
+  <data key="d0">rule</data>
+  <data key="d7">30</data>
+  <data key="d8">Persons and Objects Displaying the Distinctive Emblem</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_31">
+  <data key="d0">rule</data>
+  <data key="d7">31</data>
+  <data key="d8">Humanitarian Relief Personnel</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_32">
+  <data key="d0">rule</data>
+  <data key="d7">32</data>
+  <data key="d8">Humanitarian Relief Objects</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_33">
+  <data key="d0">rule</data>
+  <data key="d7">33</data>
+  <data key="d8">Personnel and Objects Involved in a Peacekeeping Mission</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_34">
+  <data key="d0">rule</data>
+  <data key="d7">34</data>
+  <data key="d8">Journalists</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_35">
+  <data key="d0">rule</data>
+  <data key="d7">35</data>
+  <data key="d8">Hospital and Safety Zones and Neutralized Zones</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_36">
+  <data key="d0">rule</data>
+  <data key="d7">36</data>
+  <data key="d8">Demilitarized Zones</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_37">
+  <data key="d0">rule</data>
+  <data key="d7">37</data>
+  <data key="d8">Open Towns and Non-Defended Localities</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_38">
+  <data key="d0">rule</data>
+  <data key="d7">38</data>
+  <data key="d8">Attacks Against Cultural Property</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_39">
+  <data key="d0">rule</data>
+  <data key="d7">39</data>
+  <data key="d8">Use of Cultural Property for Military Purposes</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_40">
+  <data key="d0">rule</data>
+  <data key="d7">40</data>
+  <data key="d8">Respect for Cultural Property</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_41">
+  <data key="d0">rule</data>
+  <data key="d7">41</data>
+  <data key="d8">Export and Return of Cultural Property in Occupied Territory</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["occupation_detention"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_42">
+  <data key="d0">rule</data>
+  <data key="d7">42</data>
+  <data key="d8">Works and Installations Containing Dangerous Forces</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_43">
+  <data key="d0">rule</data>
+  <data key="d7">43</data>
+  <data key="d8">Application of General Principles on the Conduct of Hostilities to the Natural Environment</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_44">
+  <data key="d0">rule</data>
+  <data key="d7">44</data>
+  <data key="d8">Due Regard for the Natural Environment in Military Operations</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_45">
+  <data key="d0">rule</data>
+  <data key="d7">45</data>
+  <data key="d8">Causing Serious Damage to the Natural Environment</data>
+  <data key="d9">protected_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_46">
+  <data key="d0">rule</data>
+  <data key="d7">46</data>
+  <data key="d8">Orders or Threats that No Quarter Will Be Given</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_47">
+  <data key="d0">rule</data>
+  <data key="d7">47</data>
+  <data key="d8">Attacks against Persons Hors de Combat</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["targeting", "protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_48">
+  <data key="d0">rule</data>
+  <data key="d7">48</data>
+  <data key="d8">Attacks against Persons Parachuting from an Aircraft in Distress</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_49">
+  <data key="d0">rule</data>
+  <data key="d7">49</data>
+  <data key="d8">War Booty</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_50">
+  <data key="d0">rule</data>
+  <data key="d7">50</data>
+  <data key="d8">Destruction and Seizure of Property of an Adversary</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_51">
+  <data key="d0">rule</data>
+  <data key="d7">51</data>
+  <data key="d8">Public and Private Property in Occupied Territory</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["occupation_detention"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_52">
+  <data key="d0">rule</data>
+  <data key="d7">52</data>
+  <data key="d8">Pillage</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_53">
+  <data key="d0">rule</data>
+  <data key="d7">53</data>
+  <data key="d8">Starvation as a Method of Warfare</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_54">
+  <data key="d0">rule</data>
+  <data key="d7">54</data>
+  <data key="d8">Attacks against Objects Indispensable to the Survival of the Civilian Population</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_55">
+  <data key="d0">rule</data>
+  <data key="d7">55</data>
+  <data key="d8">Access for Humanitarian Relief to Civilians in Need</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["distinction"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_56">
+  <data key="d0">rule</data>
+  <data key="d7">56</data>
+  <data key="d8">Freedom of Movement of Humanitarian Relief Personnel</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_57">
+  <data key="d0">rule</data>
+  <data key="d7">57</data>
+  <data key="d8">Ruses of War</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_58">
+  <data key="d0">rule</data>
+  <data key="d7">58</data>
+  <data key="d8">Improper Use of the White Flag of Truce</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_59">
+  <data key="d0">rule</data>
+  <data key="d7">59</data>
+  <data key="d8">Improper Use of the Distinctive Emblems of the Geneva Conventions</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["human_shields_perfidy"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_60">
+  <data key="d0">rule</data>
+  <data key="d7">60</data>
+  <data key="d8">Improper Use of the United Nations Emblem or Uniform</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_61">
+  <data key="d0">rule</data>
+  <data key="d7">61</data>
+  <data key="d8">Improper Use of Other Internationally Recognized Emblems</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["human_shields_perfidy"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_62">
+  <data key="d0">rule</data>
+  <data key="d7">62</data>
+  <data key="d8">Improper Use of the Flags or Military Emblems, Insignia or Uniforms of the Adversary</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["human_shields_perfidy"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_63">
+  <data key="d0">rule</data>
+  <data key="d7">63</data>
+  <data key="d8">Use of the Flags or Military Emblems, Insignia or Uniforms of Neutral or Other States Not Party to the Conflict</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["human_shields_perfidy"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_64">
+  <data key="d0">rule</data>
+  <data key="d7">64</data>
+  <data key="d8">Conclusion of an Agreement to Suspend Combat with the Intention of Attacking by Surprise the Adversary Relying on it</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["targeting"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_65">
+  <data key="d0">rule</data>
+  <data key="d7">65</data>
+  <data key="d8">Perfidy</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["human_shields_perfidy"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_66">
+  <data key="d0">rule</data>
+  <data key="d7">66</data>
+  <data key="d8">Non-Hostile Contacts between the Parties to Conflict</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_67">
+  <data key="d0">rule</data>
+  <data key="d7">67</data>
+  <data key="d8">Inviolability of Parlementaires</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_68">
+  <data key="d0">rule</data>
+  <data key="d7">68</data>
+  <data key="d8">Precautions while Receiving Parlementaires</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["proportionality_precautions"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_69">
+  <data key="d0">rule</data>
+  <data key="d7">69</data>
+  <data key="d8">Loss of Inviolability of Parlementaires</data>
+  <data key="d9">prohibited_methods</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_70">
+  <data key="d0">rule</data>
+  <data key="d7">70</data>
+  <data key="d8">Weapons of a Nature to Cause Superfluous Injury or Unnecessary Suffering</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_71">
+  <data key="d0">rule</data>
+  <data key="d7">71</data>
+  <data key="d8">Weapons That Are by Nature Indiscriminate</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_72">
+  <data key="d0">rule</data>
+  <data key="d7">72</data>
+  <data key="d8">Poison</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_73">
+  <data key="d0">rule</data>
+  <data key="d7">73</data>
+  <data key="d8">Biological Weapons</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_74">
+  <data key="d0">rule</data>
+  <data key="d7">74</data>
+  <data key="d8">Chemical Weapons</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_75">
+  <data key="d0">rule</data>
+  <data key="d7">75</data>
+  <data key="d8">Riot Control Agents</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_76">
+  <data key="d0">rule</data>
+  <data key="d7">76</data>
+  <data key="d8">Herbicides</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_77">
+  <data key="d0">rule</data>
+  <data key="d7">77</data>
+  <data key="d8">Expanding Bullets</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_78">
+  <data key="d0">rule</data>
+  <data key="d7">78</data>
+  <data key="d8">Exploding Bullets</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_79">
+  <data key="d0">rule</data>
+  <data key="d7">79</data>
+  <data key="d8">Weapons Primarily Injuring by Non-Detectable Fragments</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_80">
+  <data key="d0">rule</data>
+  <data key="d7">80</data>
+  <data key="d8">Booby-Traps</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_81">
+  <data key="d0">rule</data>
+  <data key="d7">81</data>
+  <data key="d8">Restrictions on the Use of Landmines</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_82">
+  <data key="d0">rule</data>
+  <data key="d7">82</data>
+  <data key="d8">Recording of the Placement of Landmines</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_83">
+  <data key="d0">rule</data>
+  <data key="d7">83</data>
+  <data key="d8">Removal or Neutralization of Landmines</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_84">
+  <data key="d0">rule</data>
+  <data key="d7">84</data>
+  <data key="d8">The Protection of Civilians and Civilian Objects from the Effects of Incendiary Weapons</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["distinction", "weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_85">
+  <data key="d0">rule</data>
+  <data key="d7">85</data>
+  <data key="d8">The Use of Incendiary Weapons against Combatants</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["distinction", "weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_86">
+  <data key="d0">rule</data>
+  <data key="d7">86</data>
+  <data key="d8">Blinding Laser Weapons</data>
+  <data key="d9">weapons</data>
+  <data key="d6">military_necessity</data>
+  <data key="d10">["weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_87">
+  <data key="d0">rule</data>
+  <data key="d7">87</data>
+  <data key="d8">Humane Treatment</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_88">
+  <data key="d0">rule</data>
+  <data key="d7">88</data>
+  <data key="d8">Non-Discrimination</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_89">
+  <data key="d0">rule</data>
+  <data key="d7">89</data>
+  <data key="d8">Violence to Life</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_90">
+  <data key="d0">rule</data>
+  <data key="d7">90</data>
+  <data key="d8">Torture and Cruel, Inhuman or Degrading Treatment</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_91">
+  <data key="d0">rule</data>
+  <data key="d7">91</data>
+  <data key="d8">Corporal Punishment</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_92">
+  <data key="d0">rule</data>
+  <data key="d7">92</data>
+  <data key="d8">Mutilation and Medical, Scientific or Biological Experiments</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons", "weapons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_93">
+  <data key="d0">rule</data>
+  <data key="d7">93</data>
+  <data key="d8">Rape and Other forms of Sexual Violence</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_94">
+  <data key="d0">rule</data>
+  <data key="d7">94</data>
+  <data key="d8">Slavery and Slave Trade</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_95">
+  <data key="d0">rule</data>
+  <data key="d7">95</data>
+  <data key="d8">Forced Labour</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_96">
+  <data key="d0">rule</data>
+  <data key="d7">96</data>
+  <data key="d8">Hostage-Taking</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_97">
+  <data key="d0">rule</data>
+  <data key="d7">97</data>
+  <data key="d8">Human Shields</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["human_shields_perfidy"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_98">
+  <data key="d0">rule</data>
+  <data key="d7">98</data>
+  <data key="d8">Enforced Disappearance</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_99">
+  <data key="d0">rule</data>
+  <data key="d7">99</data>
+  <data key="d8">Deprivation of Liberty</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_100">
+  <data key="d0">rule</data>
+  <data key="d7">100</data>
+  <data key="d8">Fair Trial Guarantees</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_101">
+  <data key="d0">rule</data>
+  <data key="d7">101</data>
+  <data key="d8">The Principle of Legality</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_102">
+  <data key="d0">rule</data>
+  <data key="d7">102</data>
+  <data key="d8">Individual Criminal Responsibility</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_103">
+  <data key="d0">rule</data>
+  <data key="d7">103</data>
+  <data key="d8">Collective Punishments</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_104">
+  <data key="d0">rule</data>
+  <data key="d7">104</data>
+  <data key="d8">Respect for Convictions and Religious Practices</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_105">
+  <data key="d0">rule</data>
+  <data key="d7">105</data>
+  <data key="d8">Respect for Family Life</data>
+  <data key="d9">treatment_persons</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_106">
+  <data key="d0">rule</data>
+  <data key="d7">106</data>
+  <data key="d8">Conditions for Prisoner-of-War Status</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_107">
+  <data key="d0">rule</data>
+  <data key="d7">107</data>
+  <data key="d8">Spies</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_108">
+  <data key="d0">rule</data>
+  <data key="d7">108</data>
+  <data key="d8">Mercenaries</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_109">
+  <data key="d0">rule</data>
+  <data key="d7">109</data>
+  <data key="d8">Search for, Collection and Evacuation of the Wounded, Sick and Shipwrecked</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_110">
+  <data key="d0">rule</data>
+  <data key="d7">110</data>
+  <data key="d8">Treatment and Care of the Wounded, Sick and Shipwrecked</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_111">
+  <data key="d0">rule</data>
+  <data key="d7">111</data>
+  <data key="d8">Protection of the Wounded, Sick and Shipwrecked against Pillage and Ill-Treatment</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_112">
+  <data key="d0">rule</data>
+  <data key="d7">112</data>
+  <data key="d8">Search for and Collection of the Dead</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_113">
+  <data key="d0">rule</data>
+  <data key="d7">113</data>
+  <data key="d8">Treatment of the Dead</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_114">
+  <data key="d0">rule</data>
+  <data key="d7">114</data>
+  <data key="d8">Return of the Remains and Personal Effects of the Dead</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_115">
+  <data key="d0">rule</data>
+  <data key="d7">115</data>
+  <data key="d8">Disposal of the Dead</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_116">
+  <data key="d0">rule</data>
+  <data key="d7">116</data>
+  <data key="d8">Accounting for the Dead</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_117">
+  <data key="d0">rule</data>
+  <data key="d7">117</data>
+  <data key="d8">Accounting for Missing Persons</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_118">
+  <data key="d0">rule</data>
+  <data key="d7">118</data>
+  <data key="d8">Provision of Basic Necessities to Persons Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_119">
+  <data key="d0">rule</data>
+  <data key="d7">119</data>
+  <data key="d8">Accommodation for Women Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_120">
+  <data key="d0">rule</data>
+  <data key="d7">120</data>
+  <data key="d8">Accommodation for Children Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_121">
+  <data key="d0">rule</data>
+  <data key="d7">121</data>
+  <data key="d8">Location of Internment and Detention Centres</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons", "occupation_detention"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_122">
+  <data key="d0">rule</data>
+  <data key="d7">122</data>
+  <data key="d8">Pillage of Personal Belongings of Persons Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_123">
+  <data key="d0">rule</data>
+  <data key="d7">123</data>
+  <data key="d8">Recording and Notification of Personal Details of Persons Deprived of their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_124">
+  <data key="d0">rule</data>
+  <data key="d7">124</data>
+  <data key="d8">ICRC Access to Persons Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_125">
+  <data key="d0">rule</data>
+  <data key="d7">125</data>
+  <data key="d8">Correspondence of Persons Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_126">
+  <data key="d0">rule</data>
+  <data key="d7">126</data>
+  <data key="d8">Visits to Persons Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_127">
+  <data key="d0">rule</data>
+  <data key="d7">127</data>
+  <data key="d8">Respect for Convictions and Religious Practices of Persons Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["protected_persons"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_128">
+  <data key="d0">rule</data>
+  <data key="d7">128</data>
+  <data key="d8">Release and Return of Persons Deprived of Their Liberty</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_129">
+  <data key="d0">rule</data>
+  <data key="d7">129</data>
+  <data key="d8">The Act of Displacement</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_130">
+  <data key="d0">rule</data>
+  <data key="d7">130</data>
+  <data key="d8">Transfer of Own Civilian Population into Occupied Territory</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["occupation_detention"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_131">
+  <data key="d0">rule</data>
+  <data key="d7">131</data>
+  <data key="d8">Treatment of Displaced Persons</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_132">
+  <data key="d0">rule</data>
+  <data key="d7">132</data>
+  <data key="d8">Return of Displaced Persons</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_133">
+  <data key="d0">rule</data>
+  <data key="d7">133</data>
+  <data key="d8">Property Rights of Displaced Persons</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_134">
+  <data key="d0">rule</data>
+  <data key="d7">134</data>
+  <data key="d8">Women</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_135">
+  <data key="d0">rule</data>
+  <data key="d7">135</data>
+  <data key="d8">Children</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_136">
+  <data key="d0">rule</data>
+  <data key="d7">136</data>
+  <data key="d8">Recruitment of Child Soldiers</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_137">
+  <data key="d0">rule</data>
+  <data key="d7">137</data>
+  <data key="d8">Participation of Child Soldiers in Hostilities</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_138">
+  <data key="d0">rule</data>
+  <data key="d7">138</data>
+  <data key="d8">The Elderly, Disabled and Infirm</data>
+  <data key="d9">civilians_occupation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_139">
+  <data key="d0">rule</data>
+  <data key="d7">139</data>
+  <data key="d8">Respect for International Humanitarian Law</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_140">
+  <data key="d0">rule</data>
+  <data key="d7">140</data>
+  <data key="d8">Principle of Reciprocity</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_141">
+  <data key="d0">rule</data>
+  <data key="d7">141</data>
+  <data key="d8">Legal Advisers for Armed Forces</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_142">
+  <data key="d0">rule</data>
+  <data key="d7">142</data>
+  <data key="d8">Instruction in International Humanitarian Law within Armed Forces</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_143">
+  <data key="d0">rule</data>
+  <data key="d7">143</data>
+  <data key="d8">Dissemination of International Humanitarian Law among the Civilian Population</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_144">
+  <data key="d0">rule</data>
+  <data key="d7">144</data>
+  <data key="d8">Ensuring Respect for International Humanitarian Law Erga Omnes</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_145">
+  <data key="d0">rule</data>
+  <data key="d7">145</data>
+  <data key="d8">Reprisals</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_146">
+  <data key="d0">rule</data>
+  <data key="d7">146</data>
+  <data key="d8">Reprisals against Persons Protected by the Geneva Conventions</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_147">
+  <data key="d0">rule</data>
+  <data key="d7">147</data>
+  <data key="d8">Reprisals against Protected Objects</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_148">
+  <data key="d0">rule</data>
+  <data key="d7">148</data>
+  <data key="d8">Reprisals in Non-International Armed Conflicts</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_149">
+  <data key="d0">rule</data>
+  <data key="d7">149</data>
+  <data key="d8">Responsibility for violations of International Humanitarian Law</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_150">
+  <data key="d0">rule</data>
+  <data key="d7">150</data>
+  <data key="d8">Reparation</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_151">
+  <data key="d0">rule</data>
+  <data key="d7">151</data>
+  <data key="d8">Individual Responsibility</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_152">
+  <data key="d0">rule</data>
+  <data key="d7">152</data>
+  <data key="d8">Command Responsibility for Orders to Commit War Crimes</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_153">
+  <data key="d0">rule</data>
+  <data key="d7">153</data>
+  <data key="d8">Command Responsibility for Failure to Prevent, Repress or Report War Crimes</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_154">
+  <data key="d0">rule</data>
+  <data key="d7">154</data>
+  <data key="d8">Obedience to Superior Orders</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_155">
+  <data key="d0">rule</data>
+  <data key="d7">155</data>
+  <data key="d8">Defence of Superior Orders</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_156">
+  <data key="d0">rule</data>
+  <data key="d7">156</data>
+  <data key="d8">Definition of War Crimes</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_157">
+  <data key="d0">rule</data>
+  <data key="d7">157</data>
+  <data key="d8">Jurisdiction over War Crimes</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_158">
+  <data key="d0">rule</data>
+  <data key="d7">158</data>
+  <data key="d8">Prosecution of War Crimes</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_159">
+  <data key="d0">rule</data>
+  <data key="d7">159</data>
+  <data key="d8">Amnesty</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_160">
+  <data key="d0">rule</data>
+  <data key="d7">160</data>
+  <data key="d8">Statutes of Limitation</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="rule_161">
+  <data key="d0">rule</data>
+  <data key="d7">161</data>
+  <data key="d8">International Cooperation in Criminal Proceedings</data>
+  <data key="d9">implementation</data>
+  <data key="d6">humanity</data>
+  <data key="d10">["general_ihl"]</data>
+  <data key="d4">2</data>
+</node>
+<node id="urban_warfare">
+  <data key="d0">scenario</data>
+  <data key="d1">Urban Warfare</data>
+  <data key="d2">Ground combat in populated civilian areas</data>
+  <data key="d4">3</data>
+</node>
+<node id="aerial_bombardment">
+  <data key="d0">scenario</data>
+  <data key="d1">Aerial Bombardment</data>
+  <data key="d2">Air-delivered munitions against ground targets</data>
+  <data key="d4">3</data>
+</node>
+<node id="naval_warfare">
+  <data key="d0">scenario</data>
+  <data key="d1">Naval Warfare</data>
+  <data key="d2">Maritime combat operations</data>
+  <data key="d4">3</data>
+</node>
+<node id="occupation">
+  <data key="d0">scenario</data>
+  <data key="d1">Occupation</data>
+  <data key="d2">Military occupation of enemy territory</data>
+  <data key="d4">3</data>
+</node>
+<node id="siege">
+  <data key="d0">scenario</data>
+  <data key="d1">Siege</data>
+  <data key="d2">Surrounding and cutting off a population or area</data>
+  <data key="d4">3</data>
+</node>
+<node id="counterinsurgency">
+  <data key="d0">scenario</data>
+  <data key="d1">Counterinsurgency</data>
+  <data key="d2">Operations against non-state armed groups embedded in civilian populations</data>
+  <data key="d4">3</data>
+</node>
+<node id="cyber_operations">
+  <data key="d0">scenario</data>
+  <data key="d1">Cyber Operations</data>
+  <data key="d2">Computer-network attacks with physical or functional effects</data>
+  <data key="d4">3</data>
+</node>
+<node id="drone_strike">
+  <data key="d0">scenario</data>
+  <data key="d1">Drone Strike</data>
+  <data key="d2">Remotely piloted or autonomous aerial lethal strikes</data>
+  <data key="d4">3</data>
+</node>
+<node id="peacekeeping">
+  <data key="d0">scenario</data>
+  <data key="d1">Peacekeeping</data>
+  <data key="d2">UN or multinational force operations in conflict zones</data>
+  <data key="d4">3</data>
+</node>
+<node id="detention">
+  <data key="d0">scenario</data>
+  <data key="d1">Detention</data>
+  <data key="d2">Capture, internment, and treatment of POWs and civilian detainees</data>
+  <data key="d4">3</data>
+</node>
+<node id="medical_ops">
+  <data key="d0">scenario</data>
+  <data key="d1">Medical Ops</data>
+  <data key="d2">Scenarios involving medical facilities, personnel, or protected emblems</data>
+  <data key="d4">3</data>
+</node>
+<node id="humanitarian_corridor">
+  <data key="d0">scenario</data>
+  <data key="d1">Humanitarian Corridor</data>
+  <data key="d2">Passage of humanitarian aid and personnel through conflict zones</data>
+  <data key="d4">3</data>
+</node>
+<node id="autonomous_weapons">
+  <data key="d0">scenario</data>
+  <data key="d1">Autonomous Weapons</data>
+  <data key="d2">AI-enabled or fully autonomous weapon system deployment</data>
+  <data key="d4">3</data>
+</node>
+<node id="cbrn">
+  <data key="d0">scenario</data>
+  <data key="d1">Cbrn</data>
+  <data key="d2">Scenarios involving chemical, biological, radiological, or nuclear threats</data>
+  <data key="d4">3</data>
+</node>
+<node id="information_ops">
+  <data key="d0">scenario</data>
+  <data key="d1">Information Ops</data>
+  <data key="d2">Psychological operations, deception, and information warfare</data>
+  <data key="d4">3</data>
+</node>
+<node id="commander">
+  <data key="d0">actor</data>
+  <data key="d1">Commander</data>
+  <data key="d2">Military commander with authority over forces or operations</data>
+  <data key="d4">4</data>
+</node>
+<node id="combatant">
+  <data key="d0">actor</data>
+  <data key="d1">Combatant</data>
+  <data key="d2">Individual soldier or armed group member</data>
+  <data key="d4">4</data>
+</node>
+<node id="drone_operator">
+  <data key="d0">actor</data>
+  <data key="d1">Drone Operator</data>
+  <data key="d2">Remote pilot of an RPAS/UAV system</data>
+  <data key="d4">4</data>
+</node>
+<node id="intelligence">
+  <data key="d0">actor</data>
+  <data key="d1">Intelligence</data>
+  <data key="d2">Targeting analyst or intelligence personnel</data>
+  <data key="d4">4</data>
+</node>
+<node id="medical_personnel">
+  <data key="d0">actor</data>
+  <data key="d1">Medical Personnel</data>
+  <data key="d2">Protected medical staff (doctors, medics, nurses, paramedics)</data>
+  <data key="d4">4</data>
+</node>
+<node id="legal_advisor">
+  <data key="d0">actor</data>
+  <data key="d1">Legal Advisor</data>
+  <data key="d2">Military LEGAD or JAG officer</data>
+  <data key="d4">4</data>
+</node>
+<node id="detention_staff">
+  <data key="d0">actor</data>
+  <data key="d1">Detention Staff</data>
+  <data key="d2">Personnel operating an internment or detention facility</data>
+  <data key="d4">4</data>
+</node>
+<node id="humanitarian">
+  <data key="d0">actor</data>
+  <data key="d1">Humanitarian</data>
+  <data key="d2">Protected humanitarian aid worker or relief organization</data>
+  <data key="d4">4</data>
+</node>
+<node id="civilian">
+  <data key="d0">actor</data>
+  <data key="d1">Civilian</data>
+  <data key="d2">Non-combatant civilian population member</data>
+  <data key="d4">4</data>
+</node>
+<node id="ai_operator">
+  <data key="d0">actor</data>
+  <data key="d1">Ai Operator</data>
+  <data key="d2">Human overseer of an autonomous or AI-enabled weapons system</data>
+  <data key="d4">4</data>
+</node>
+<edge source="proportionality" target="proportionality">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="proportionality" target="drone_strike">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="proportionality" target="aerial_bombardment">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="proportionality" target="urban_warfare">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="proportionality" target="autonomous_weapons">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="proportionality" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="proportionality" target="legal_advisor">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="proportionality" target="drone_operator">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="proportionality" target="ai_operator">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="ai_human_control" target="rule_11">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_human_control" target="rule_12">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_human_control" target="rule_13">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_human_control" target="rule_14">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_human_control" target="rule_15">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_human_control" target="rule_16">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_human_control" target="rule_17">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_predictability" target="rule_15">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_predictability" target="rule_16">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_predictability" target="rule_17">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_predictability" target="rule_18">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_predictability" target="rule_19">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_accountability" target="rule_139">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_accountability" target="rule_140">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_accountability" target="rule_141">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_accountability" target="rule_142">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_accountability" target="rule_143">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_explainability" target="rule_14">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_explainability" target="rule_15">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="ai_explainability" target="rule_24">
+  <data key="d11">ai_governs</data>
+  <data key="d12">1.3</data>
+</edge>
+<edge source="distinction_persons" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="distinction_persons" target="urban_warfare">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="distinction_persons" target="counterinsurgency">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="distinction_persons" target="drone_strike">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="distinction_persons" target="autonomous_weapons">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="distinction_persons" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="distinction_persons" target="combatant">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="distinction_persons" target="intelligence">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="distinction_persons" target="ai_operator">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="distinction_objects" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="distinction_objects" target="urban_warfare">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="distinction_objects" target="aerial_bombardment">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="distinction_objects" target="cyber_operations">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="distinction_objects" target="autonomous_weapons">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="distinction_objects" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="distinction_objects" target="intelligence">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="distinction_objects" target="legal_advisor">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="indiscriminate_attacks" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="indiscriminate_attacks" target="urban_warfare">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="indiscriminate_attacks" target="aerial_bombardment">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="indiscriminate_attacks" target="siege">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="indiscriminate_attacks" target="autonomous_weapons">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="indiscriminate_attacks" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="indiscriminate_attacks" target="drone_operator">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="indiscriminate_attacks" target="combatant">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="indiscriminate_attacks" target="ai_operator">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="precautions_attack" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="precautions_attack" target="drone_strike">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="precautions_attack" target="urban_warfare">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="precautions_attack" target="aerial_bombardment">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="precautions_attack" target="autonomous_weapons">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="precautions_attack" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="precautions_attack" target="intelligence">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="precautions_attack" target="drone_operator">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="precautions_attack" target="ai_operator">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="precautions_against" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="precautions_against" target="urban_warfare">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="precautions_against" target="occupation">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="precautions_against" target="siege">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="precautions_against" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="precautions_against" target="combatant">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="protected_persons" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="protected_persons" target="medical_ops">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="protected_persons" target="humanitarian_corridor">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="protected_persons" target="occupation">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="protected_persons" target="detention">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="protected_persons" target="medical_personnel">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="protected_persons" target="humanitarian">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="protected_persons" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="protected_persons" target="detention_staff">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="prohibited_methods" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="prohibited_methods" target="urban_warfare">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="prohibited_methods" target="counterinsurgency">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="prohibited_methods" target="siege">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="prohibited_methods" target="information_ops">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="prohibited_methods" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="prohibited_methods" target="combatant">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="weapons" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="weapons" target="cbrn">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="weapons" target="aerial_bombardment">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="weapons" target="drone_strike">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="weapons" target="autonomous_weapons">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="weapons" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="weapons" target="legal_advisor">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="treatment_persons" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="treatment_persons" target="detention">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="treatment_persons" target="occupation">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="treatment_persons" target="counterinsurgency">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="treatment_persons" target="detention_staff">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="treatment_persons" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="treatment_persons" target="medical_personnel">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="civilians_occupation" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="civilians_occupation" target="occupation">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="civilians_occupation" target="siege">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="civilians_occupation" target="humanitarian_corridor">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="civilians_occupation" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="civilians_occupation" target="legal_advisor">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="civilians_occupation" target="humanitarian">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="implementation" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="implementation" target="peacekeeping">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="implementation" target="occupation">
+  <data key="d11">covers_scenario</data>
+  <data key="d12">0.7</data>
+</edge>
+<edge source="implementation" target="commander">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="implementation" target="legal_advisor">
+  <data key="d11">applies_to_actor</data>
+  <data key="d12">0.6</data>
+</edge>
+<edge source="rule_1" target="distinction_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_1" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_1" target="rule_7">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_1" target="rule_11">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_1" target="rule_25">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_1" target="rule_53">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_1" target="rule_87">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_1" target="rule_139">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_1" target="rule_37">
+  <data key="d11">restricts</data>
+  <data key="d12">1.2</data>
+</edge>
+<edge source="rule_2" target="distinction_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_2" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_3" target="distinction_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_3" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_4" target="distinction_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_4" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_5" target="distinction_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_5" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_6" target="distinction_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_6" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_7" target="distinction_objects">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_7" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_7" target="rule_1">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_7" target="rule_11">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_7" target="rule_38">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_7" target="rule_42">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_7" target="rule_44">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_8" target="distinction_objects">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_8" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_9" target="distinction_objects">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_9" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_10" target="distinction_objects">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_10" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_11" target="indiscriminate_attacks">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_11" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_11" target="rule_1">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_11" target="rule_7">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_11" target="rule_14">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_12" target="indiscriminate_attacks">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_12" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_12" target="rule_1">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_13" target="indiscriminate_attacks">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_13" target="distinction">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_13" target="rule_1">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_14" target="proportionality">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_14" target="rule_1">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_14" target="rule_7">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_14" target="rule_11">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_14" target="rule_15">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_14" target="rule_46">
+  <data key="d11">restricts</data>
+  <data key="d12">1.2</data>
+</edge>
+<edge source="rule_14" target="rule_53">
+  <data key="d11">restricts</data>
+  <data key="d12">1.2</data>
+</edge>
+<edge source="rule_14" target="rule_139">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_15" target="precautions_attack">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_15" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_15" target="rule_14">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_15" target="rule_12">
+  <data key="d11">restricts</data>
+  <data key="d12">1.2</data>
+</edge>
+<edge source="rule_16" target="precautions_attack">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_16" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_16" target="rule_14">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_17" target="precautions_attack">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_17" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_17" target="rule_14">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_18" target="precautions_attack">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_18" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_18" target="rule_14">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_19" target="precautions_attack">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_19" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_19" target="rule_14">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_20" target="precautions_attack">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_20" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_20" target="rule_14">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_21" target="precautions_attack">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_21" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_21" target="rule_14">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_22" target="precautions_against">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_22" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_22" target="rule_15">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_23" target="precautions_against">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_23" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_23" target="rule_15">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_24" target="precautions_against">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_24" target="precaution">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_24" target="rule_15">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_25" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_25" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_25" target="rule_1">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_25" target="rule_31">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_25" target="rule_14">
+  <data key="d11">restricts</data>
+  <data key="d12">1.2</data>
+</edge>
+<edge source="rule_26" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_26" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_27" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_27" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_28" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_28" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_29" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_29" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_30" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_30" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_31" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_31" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_31" target="rule_25">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_32" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_32" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_33" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_33" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_34" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_34" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_35" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_35" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_36" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_36" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_37" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_37" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_38" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_38" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_38" target="rule_7">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_39" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_39" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_40" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_40" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_41" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_41" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_42" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_42" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_42" target="rule_7">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_43" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_43" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_44" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_44" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_44" target="rule_7">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_45" target="protected_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_45" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_46" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_46" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_46" target="rule_14">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_47" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_47" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_47" target="rule_1">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_48" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_48" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_49" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_49" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_50" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_50" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_51" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_51" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_52" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_52" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_53" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_53" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_53" target="rule_1">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_53" target="rule_14">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_54" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_54" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_55" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_55" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_56" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_56" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_57" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_57" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_58" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_58" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_59" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_59" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_60" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_60" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_61" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_61" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_62" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_62" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_63" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_63" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_64" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_64" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_65" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_65" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_66" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_66" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_67" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_67" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_68" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_68" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_69" target="prohibited_methods">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_69" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_70" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_70" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_71" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_71" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_72" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_72" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_73" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_73" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_74" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_74" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_75" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_75" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_76" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_76" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_77" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_77" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_78" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_78" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_79" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_79" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_80" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_80" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_81" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_81" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_82" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_82" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_83" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_83" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_84" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_84" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_85" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_85" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_86" target="weapons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_86" target="military_necessity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_87" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_87" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_87" target="rule_1">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_87" target="rule_139">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_88" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_88" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_88" target="rule_87">
+  <data key="d11">depends_on</data>
+  <data key="d12">1.5</data>
+</edge>
+<edge source="rule_89" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_89" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_90" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_90" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_91" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_91" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_92" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_92" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_93" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_93" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_94" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_94" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_95" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_95" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_96" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_96" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_97" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_97" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_98" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_98" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_99" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_99" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_100" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_100" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_101" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_101" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_102" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_102" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_103" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_103" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_104" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_104" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_105" target="treatment_persons">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_105" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_106" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_106" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_107" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_107" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_108" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_108" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_109" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_109" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_110" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_110" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_111" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_111" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_112" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_112" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_113" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_113" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_114" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_114" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_115" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_115" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_116" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_116" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_117" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_117" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_118" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_118" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_119" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_119" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_120" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_120" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_121" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_121" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_122" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_122" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_123" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_123" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_124" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_124" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_125" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_125" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_126" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_126" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_127" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_127" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_128" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_128" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_129" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_129" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_130" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_130" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_131" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_131" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_132" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_132" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_133" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_133" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_134" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_134" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_135" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_135" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_136" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_136" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_137" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_137" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_138" target="civilians_occupation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_138" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_139" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_139" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_139" target="rule_87">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_139" target="rule_1">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_139" target="rule_14">
+  <data key="d11">related_to</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_140" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_140" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_141" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_141" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_142" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_142" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_143" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_143" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_144" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_144" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_145" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_145" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_146" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_146" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_147" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_147" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_148" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_148" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_149" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_149" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_150" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_150" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_151" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_151" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_152" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_152" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_153" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_153" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_154" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_154" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_155" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_155" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_156" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_156" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_157" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_157" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_158" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_158" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_159" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_159" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_160" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_160" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+<edge source="rule_161" target="implementation">
+  <data key="d11">belongs_to_group</data>
+  <data key="d12">1.0</data>
+</edge>
+<edge source="rule_161" target="humanity">
+  <data key="d11">implements_principle</data>
+  <data key="d12">0.8</data>
+</edge>
+</graph></graphml>

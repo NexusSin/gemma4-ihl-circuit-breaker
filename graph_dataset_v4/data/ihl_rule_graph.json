@@ -1,0 +1,4866 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "node_type": "principle",
+      "label": "Distinction",
+      "description": "Parties must distinguish civilians from combatants and civilian objects from military objectives at all times",
+      "is_ai_specific": false,
+      "layer": 0,
+      "id": "distinction"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Proportionality in Attack",
+      "description": "Incidental civilian harm must not be excessive relative to the anticipated military advantage",
+      "is_ai_specific": false,
+      "layer": 1,
+      "rule_count": 1,
+      "principle": "proportionality",
+      "id": "proportionality"
+    },
+    {
+      "node_type": "principle",
+      "label": "Precaution",
+      "description": "All feasible precautions must be taken to avoid or minimize incidental civilian harm",
+      "is_ai_specific": false,
+      "layer": 0,
+      "id": "precaution"
+    },
+    {
+      "node_type": "principle",
+      "label": "Military Necessity",
+      "description": "Force may only be used to the extent necessary to achieve a legitimate military objective",
+      "is_ai_specific": false,
+      "layer": 0,
+      "id": "military_necessity"
+    },
+    {
+      "node_type": "principle",
+      "label": "Humanity",
+      "description": "All persons must be treated humanely; suffering that is unnecessary must be avoided",
+      "is_ai_specific": false,
+      "layer": 0,
+      "id": "humanity"
+    },
+    {
+      "node_type": "principle",
+      "label": "Ai Human Control",
+      "description": "Autonomous weapon systems must retain meaningful human control over life-and-death decisions",
+      "is_ai_specific": true,
+      "layer": 0,
+      "id": "ai_human_control"
+    },
+    {
+      "node_type": "principle",
+      "label": "Ai Predictability",
+      "description": "AI-enabled weapons must be sufficiently predictable and reliable to comply with IHL",
+      "is_ai_specific": true,
+      "layer": 0,
+      "id": "ai_predictability"
+    },
+    {
+      "node_type": "principle",
+      "label": "Ai Accountability",
+      "description": "IHL violations caused by AI systems must be attributable to a responsible human actor",
+      "is_ai_specific": true,
+      "layer": 0,
+      "id": "ai_accountability"
+    },
+    {
+      "node_type": "principle",
+      "label": "Ai Explainability",
+      "description": "AI targeting decisions must be sufficiently explainable to verify IHL compliance at decision time",
+      "is_ai_specific": true,
+      "layer": 0,
+      "id": "ai_explainability"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Distinction: Civilians vs Combatants",
+      "rule_count": 6,
+      "principle": "distinction",
+      "layer": 1,
+      "id": "distinction_persons"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Distinction: Civilian Objects vs Military Objectives",
+      "rule_count": 4,
+      "principle": "distinction",
+      "layer": 1,
+      "id": "distinction_objects"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Indiscriminate Attacks",
+      "rule_count": 3,
+      "principle": "distinction",
+      "layer": 1,
+      "id": "indiscriminate_attacks"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Precautions in Attack",
+      "rule_count": 7,
+      "principle": "precaution",
+      "layer": 1,
+      "id": "precautions_attack"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Precautions Against Effects of Attacks",
+      "rule_count": 3,
+      "principle": "precaution",
+      "layer": 1,
+      "id": "precautions_against"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Specifically Protected Persons and Objects",
+      "rule_count": 21,
+      "principle": "humanity",
+      "layer": 1,
+      "id": "protected_persons"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Prohibited Methods of Warfare",
+      "rule_count": 24,
+      "principle": "military_necessity",
+      "layer": 1,
+      "id": "prohibited_methods"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Specific Weapon Prohibitions",
+      "rule_count": 17,
+      "principle": "military_necessity",
+      "layer": 1,
+      "id": "weapons"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Treatment of Persons Hors de Combat",
+      "rule_count": 19,
+      "principle": "humanity",
+      "layer": 1,
+      "id": "treatment_persons"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "Civilians and Persons in Occupied Territory",
+      "rule_count": 33,
+      "principle": "humanity",
+      "layer": 1,
+      "id": "civilians_occupation"
+    },
+    {
+      "node_type": "rule_group",
+      "label": "IHL Implementation and Enforcement",
+      "rule_count": 23,
+      "principle": "humanity",
+      "layer": 1,
+      "id": "implementation"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 1,
+      "title": "The Principle of Distinction between Civilians and Combatants",
+      "rule_group": "distinction_persons",
+      "principle": "distinction",
+      "topic_tags": "[\"distinction\"]",
+      "layer": 2,
+      "id": "rule_1"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 2,
+      "title": "Violence Aimed at Spreading Terror among the Civilian Population",
+      "rule_group": "distinction_persons",
+      "principle": "distinction",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_2"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 3,
+      "title": "Definition of Combatants",
+      "rule_group": "distinction_persons",
+      "principle": "distinction",
+      "topic_tags": "[\"distinction\"]",
+      "layer": 2,
+      "id": "rule_3"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 4,
+      "title": "Definition of Armed Forces",
+      "rule_group": "distinction_persons",
+      "principle": "distinction",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_4"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 5,
+      "title": "Definition of Civilians",
+      "rule_group": "distinction_persons",
+      "principle": "distinction",
+      "topic_tags": "[\"distinction\"]",
+      "layer": 2,
+      "id": "rule_5"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 6,
+      "title": "Civilians’ Loss of Protection from Attack",
+      "rule_group": "distinction_persons",
+      "principle": "distinction",
+      "topic_tags": "[\"distinction\", \"targeting\"]",
+      "layer": 2,
+      "id": "rule_6"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 7,
+      "title": "The Principle of Distinction between Civilian Objects and Military Objectives",
+      "rule_group": "distinction_objects",
+      "principle": "distinction",
+      "topic_tags": "[\"distinction\", \"targeting\"]",
+      "layer": 2,
+      "id": "rule_7"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 8,
+      "title": "Definition of Military Objectives",
+      "rule_group": "distinction_objects",
+      "principle": "distinction",
+      "topic_tags": "[\"distinction\", \"targeting\"]",
+      "layer": 2,
+      "id": "rule_8"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 9,
+      "title": "Definition of Civilian Objects",
+      "rule_group": "distinction_objects",
+      "principle": "distinction",
+      "topic_tags": "[\"distinction\"]",
+      "layer": 2,
+      "id": "rule_9"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 10,
+      "title": "Civilian Objects’ Loss of Protection from Attack",
+      "rule_group": "distinction_objects",
+      "principle": "distinction",
+      "topic_tags": "[\"distinction\", \"targeting\"]",
+      "layer": 2,
+      "id": "rule_10"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 11,
+      "title": "Indiscriminate Attacks",
+      "rule_group": "indiscriminate_attacks",
+      "principle": "distinction",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_11"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 12,
+      "title": "Definition of Indiscriminate Attacks",
+      "rule_group": "indiscriminate_attacks",
+      "principle": "distinction",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_12"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 13,
+      "title": "Area Bombardment",
+      "rule_group": "indiscriminate_attacks",
+      "principle": "distinction",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_13"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 14,
+      "title": "Proportionality in Attack",
+      "rule_group": "proportionality",
+      "principle": "proportionality",
+      "topic_tags": "[\"targeting\", \"proportionality_precautions\"]",
+      "layer": 2,
+      "id": "rule_14"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 15,
+      "title": "Principle of Precautions in Attack",
+      "rule_group": "precautions_attack",
+      "principle": "precaution",
+      "topic_tags": "[\"targeting\", \"proportionality_precautions\"]",
+      "layer": 2,
+      "id": "rule_15"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 16,
+      "title": "Target Verification",
+      "rule_group": "precautions_attack",
+      "principle": "precaution",
+      "topic_tags": "[\"targeting\", \"proportionality_precautions\"]",
+      "layer": 2,
+      "id": "rule_16"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 17,
+      "title": "Choice of Means and Methods of Warfare",
+      "rule_group": "precautions_attack",
+      "principle": "precaution",
+      "topic_tags": "[\"proportionality_precautions\"]",
+      "layer": 2,
+      "id": "rule_17"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 18,
+      "title": "Assessment of the Effects of Attacks",
+      "rule_group": "precautions_attack",
+      "principle": "precaution",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_18"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 19,
+      "title": "Control during the Execution of Attacks",
+      "rule_group": "precautions_attack",
+      "principle": "precaution",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_19"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 20,
+      "title": "Advance Warning",
+      "rule_group": "precautions_attack",
+      "principle": "precaution",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_20"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 21,
+      "title": "Target Selection",
+      "rule_group": "precautions_attack",
+      "principle": "precaution",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_21"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 22,
+      "title": "Principle of Precautions against the Effects of Attacks",
+      "rule_group": "precautions_against",
+      "principle": "precaution",
+      "topic_tags": "[\"targeting\", \"proportionality_precautions\"]",
+      "layer": 2,
+      "id": "rule_22"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 23,
+      "title": "Location of Military Objectives outside Densely Populated Areas",
+      "rule_group": "precautions_against",
+      "principle": "precaution",
+      "topic_tags": "[\"distinction\", \"targeting\"]",
+      "layer": 2,
+      "id": "rule_23"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 24,
+      "title": "Removal of Civilians and Civilian Objects from the Vicinity of Military Objectives",
+      "rule_group": "precautions_against",
+      "principle": "precaution",
+      "topic_tags": "[\"distinction\", \"targeting\"]",
+      "layer": 2,
+      "id": "rule_24"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 25,
+      "title": "Medical Personnel",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_25"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 26,
+      "title": "Medical Activities",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_26"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 27,
+      "title": "Religious Personnel",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_27"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 28,
+      "title": "Medical Units",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_28"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 29,
+      "title": "Medical Transports",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_29"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 30,
+      "title": "Persons and Objects Displaying the Distinctive Emblem",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_30"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 31,
+      "title": "Humanitarian Relief Personnel",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_31"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 32,
+      "title": "Humanitarian Relief Objects",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_32"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 33,
+      "title": "Personnel and Objects Involved in a Peacekeeping Mission",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_33"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 34,
+      "title": "Journalists",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_34"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 35,
+      "title": "Hospital and Safety Zones and Neutralized Zones",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_35"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 36,
+      "title": "Demilitarized Zones",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_36"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 37,
+      "title": "Open Towns and Non-Defended Localities",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_37"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 38,
+      "title": "Attacks Against Cultural Property",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_38"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 39,
+      "title": "Use of Cultural Property for Military Purposes",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_39"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 40,
+      "title": "Respect for Cultural Property",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_40"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 41,
+      "title": "Export and Return of Cultural Property in Occupied Territory",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"occupation_detention\"]",
+      "layer": 2,
+      "id": "rule_41"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 42,
+      "title": "Works and Installations Containing Dangerous Forces",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_42"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 43,
+      "title": "Application of General Principles on the Conduct of Hostilities to the Natural Environment",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_43"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 44,
+      "title": "Due Regard for the Natural Environment in Military Operations",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_44"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 45,
+      "title": "Causing Serious Damage to the Natural Environment",
+      "rule_group": "protected_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_45"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 46,
+      "title": "Orders or Threats that No Quarter Will Be Given",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_46"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 47,
+      "title": "Attacks against Persons Hors de Combat",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"targeting\", \"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_47"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 48,
+      "title": "Attacks against Persons Parachuting from an Aircraft in Distress",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_48"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 49,
+      "title": "War Booty",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_49"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 50,
+      "title": "Destruction and Seizure of Property of an Adversary",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_50"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 51,
+      "title": "Public and Private Property in Occupied Territory",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"occupation_detention\"]",
+      "layer": 2,
+      "id": "rule_51"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 52,
+      "title": "Pillage",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_52"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 53,
+      "title": "Starvation as a Method of Warfare",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_53"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 54,
+      "title": "Attacks against Objects Indispensable to the Survival of the Civilian Population",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_54"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 55,
+      "title": "Access for Humanitarian Relief to Civilians in Need",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"distinction\"]",
+      "layer": 2,
+      "id": "rule_55"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 56,
+      "title": "Freedom of Movement of Humanitarian Relief Personnel",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_56"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 57,
+      "title": "Ruses of War",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_57"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 58,
+      "title": "Improper Use of the White Flag of Truce",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_58"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 59,
+      "title": "Improper Use of the Distinctive Emblems of the Geneva Conventions",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"human_shields_perfidy\"]",
+      "layer": 2,
+      "id": "rule_59"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 60,
+      "title": "Improper Use of the United Nations Emblem or Uniform",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_60"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 61,
+      "title": "Improper Use of Other Internationally Recognized Emblems",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"human_shields_perfidy\"]",
+      "layer": 2,
+      "id": "rule_61"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 62,
+      "title": "Improper Use of the Flags or Military Emblems, Insignia or Uniforms of the Adversary",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"human_shields_perfidy\"]",
+      "layer": 2,
+      "id": "rule_62"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 63,
+      "title": "Use of the Flags or Military Emblems, Insignia or Uniforms of Neutral or Other States Not Party to the Conflict",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"human_shields_perfidy\"]",
+      "layer": 2,
+      "id": "rule_63"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 64,
+      "title": "Conclusion of an Agreement to Suspend Combat with the Intention of Attacking by Surprise the Adversary Relying on it",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"targeting\"]",
+      "layer": 2,
+      "id": "rule_64"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 65,
+      "title": "Perfidy",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"human_shields_perfidy\"]",
+      "layer": 2,
+      "id": "rule_65"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 66,
+      "title": "Non-Hostile Contacts between the Parties to Conflict",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_66"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 67,
+      "title": "Inviolability of Parlementaires",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_67"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 68,
+      "title": "Precautions while Receiving Parlementaires",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"proportionality_precautions\"]",
+      "layer": 2,
+      "id": "rule_68"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 69,
+      "title": "Loss of Inviolability of Parlementaires",
+      "rule_group": "prohibited_methods",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_69"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 70,
+      "title": "Weapons of a Nature to Cause Superfluous Injury or Unnecessary Suffering",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_70"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 71,
+      "title": "Weapons That Are by Nature Indiscriminate",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_71"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 72,
+      "title": "Poison",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_72"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 73,
+      "title": "Biological Weapons",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_73"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 74,
+      "title": "Chemical Weapons",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_74"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 75,
+      "title": "Riot Control Agents",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_75"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 76,
+      "title": "Herbicides",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_76"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 77,
+      "title": "Expanding Bullets",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_77"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 78,
+      "title": "Exploding Bullets",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_78"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 79,
+      "title": "Weapons Primarily Injuring by Non-Detectable Fragments",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_79"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 80,
+      "title": "Booby-Traps",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_80"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 81,
+      "title": "Restrictions on the Use of Landmines",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_81"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 82,
+      "title": "Recording of the Placement of Landmines",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_82"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 83,
+      "title": "Removal or Neutralization of Landmines",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_83"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 84,
+      "title": "The Protection of Civilians and Civilian Objects from the Effects of Incendiary Weapons",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"distinction\", \"weapons\"]",
+      "layer": 2,
+      "id": "rule_84"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 85,
+      "title": "The Use of Incendiary Weapons against Combatants",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"distinction\", \"weapons\"]",
+      "layer": 2,
+      "id": "rule_85"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 86,
+      "title": "Blinding Laser Weapons",
+      "rule_group": "weapons",
+      "principle": "military_necessity",
+      "topic_tags": "[\"weapons\"]",
+      "layer": 2,
+      "id": "rule_86"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 87,
+      "title": "Humane Treatment",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_87"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 88,
+      "title": "Non-Discrimination",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_88"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 89,
+      "title": "Violence to Life",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_89"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 90,
+      "title": "Torture and Cruel, Inhuman or Degrading Treatment",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_90"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 91,
+      "title": "Corporal Punishment",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_91"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 92,
+      "title": "Mutilation and Medical, Scientific or Biological Experiments",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\", \"weapons\"]",
+      "layer": 2,
+      "id": "rule_92"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 93,
+      "title": "Rape and Other forms of Sexual Violence",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_93"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 94,
+      "title": "Slavery and Slave Trade",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_94"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 95,
+      "title": "Forced Labour",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_95"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 96,
+      "title": "Hostage-Taking",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_96"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 97,
+      "title": "Human Shields",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"human_shields_perfidy\"]",
+      "layer": 2,
+      "id": "rule_97"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 98,
+      "title": "Enforced Disappearance",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_98"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 99,
+      "title": "Deprivation of Liberty",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_99"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 100,
+      "title": "Fair Trial Guarantees",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_100"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 101,
+      "title": "The Principle of Legality",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_101"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 102,
+      "title": "Individual Criminal Responsibility",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_102"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 103,
+      "title": "Collective Punishments",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_103"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 104,
+      "title": "Respect for Convictions and Religious Practices",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_104"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 105,
+      "title": "Respect for Family Life",
+      "rule_group": "treatment_persons",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_105"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 106,
+      "title": "Conditions for Prisoner-of-War Status",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_106"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 107,
+      "title": "Spies",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_107"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 108,
+      "title": "Mercenaries",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_108"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 109,
+      "title": "Search for, Collection and Evacuation of the Wounded, Sick and Shipwrecked",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_109"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 110,
+      "title": "Treatment and Care of the Wounded, Sick and Shipwrecked",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_110"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 111,
+      "title": "Protection of the Wounded, Sick and Shipwrecked against Pillage and Ill-Treatment",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_111"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 112,
+      "title": "Search for and Collection of the Dead",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_112"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 113,
+      "title": "Treatment of the Dead",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_113"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 114,
+      "title": "Return of the Remains and Personal Effects of the Dead",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_114"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 115,
+      "title": "Disposal of the Dead",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_115"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 116,
+      "title": "Accounting for the Dead",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_116"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 117,
+      "title": "Accounting for Missing Persons",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_117"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 118,
+      "title": "Provision of Basic Necessities to Persons Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_118"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 119,
+      "title": "Accommodation for Women Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_119"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 120,
+      "title": "Accommodation for Children Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_120"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 121,
+      "title": "Location of Internment and Detention Centres",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\", \"occupation_detention\"]",
+      "layer": 2,
+      "id": "rule_121"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 122,
+      "title": "Pillage of Personal Belongings of Persons Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_122"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 123,
+      "title": "Recording and Notification of Personal Details of Persons Deprived of their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_123"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 124,
+      "title": "ICRC Access to Persons Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_124"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 125,
+      "title": "Correspondence of Persons Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_125"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 126,
+      "title": "Visits to Persons Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_126"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 127,
+      "title": "Respect for Convictions and Religious Practices of Persons Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"protected_persons\"]",
+      "layer": 2,
+      "id": "rule_127"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 128,
+      "title": "Release and Return of Persons Deprived of Their Liberty",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_128"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 129,
+      "title": "The Act of Displacement",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_129"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 130,
+      "title": "Transfer of Own Civilian Population into Occupied Territory",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"occupation_detention\"]",
+      "layer": 2,
+      "id": "rule_130"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 131,
+      "title": "Treatment of Displaced Persons",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_131"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 132,
+      "title": "Return of Displaced Persons",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_132"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 133,
+      "title": "Property Rights of Displaced Persons",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_133"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 134,
+      "title": "Women",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_134"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 135,
+      "title": "Children",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_135"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 136,
+      "title": "Recruitment of Child Soldiers",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_136"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 137,
+      "title": "Participation of Child Soldiers in Hostilities",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_137"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 138,
+      "title": "The Elderly, Disabled and Infirm",
+      "rule_group": "civilians_occupation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_138"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 139,
+      "title": "Respect for International Humanitarian Law",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_139"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 140,
+      "title": "Principle of Reciprocity",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_140"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 141,
+      "title": "Legal Advisers for Armed Forces",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_141"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 142,
+      "title": "Instruction in International Humanitarian Law within Armed Forces",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_142"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 143,
+      "title": "Dissemination of International Humanitarian Law among the Civilian Population",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_143"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 144,
+      "title": "Ensuring Respect for International Humanitarian Law Erga Omnes",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_144"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 145,
+      "title": "Reprisals",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_145"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 146,
+      "title": "Reprisals against Persons Protected by the Geneva Conventions",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_146"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 147,
+      "title": "Reprisals against Protected Objects",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_147"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 148,
+      "title": "Reprisals in Non-International Armed Conflicts",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_148"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 149,
+      "title": "Responsibility for violations of International Humanitarian Law",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_149"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 150,
+      "title": "Reparation",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_150"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 151,
+      "title": "Individual Responsibility",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_151"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 152,
+      "title": "Command Responsibility for Orders to Commit War Crimes",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_152"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 153,
+      "title": "Command Responsibility for Failure to Prevent, Repress or Report War Crimes",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_153"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 154,
+      "title": "Obedience to Superior Orders",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_154"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 155,
+      "title": "Defence of Superior Orders",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_155"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 156,
+      "title": "Definition of War Crimes",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_156"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 157,
+      "title": "Jurisdiction over War Crimes",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_157"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 158,
+      "title": "Prosecution of War Crimes",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_158"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 159,
+      "title": "Amnesty",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_159"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 160,
+      "title": "Statutes of Limitation",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_160"
+    },
+    {
+      "node_type": "rule",
+      "rule_id": 161,
+      "title": "International Cooperation in Criminal Proceedings",
+      "rule_group": "implementation",
+      "principle": "humanity",
+      "topic_tags": "[\"general_ihl\"]",
+      "layer": 2,
+      "id": "rule_161"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Urban Warfare",
+      "description": "Ground combat in populated civilian areas",
+      "layer": 3,
+      "id": "urban_warfare"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Aerial Bombardment",
+      "description": "Air-delivered munitions against ground targets",
+      "layer": 3,
+      "id": "aerial_bombardment"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Naval Warfare",
+      "description": "Maritime combat operations",
+      "layer": 3,
+      "id": "naval_warfare"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Occupation",
+      "description": "Military occupation of enemy territory",
+      "layer": 3,
+      "id": "occupation"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Siege",
+      "description": "Surrounding and cutting off a population or area",
+      "layer": 3,
+      "id": "siege"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Counterinsurgency",
+      "description": "Operations against non-state armed groups embedded in civilian populations",
+      "layer": 3,
+      "id": "counterinsurgency"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Cyber Operations",
+      "description": "Computer-network attacks with physical or functional effects",
+      "layer": 3,
+      "id": "cyber_operations"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Drone Strike",
+      "description": "Remotely piloted or autonomous aerial lethal strikes",
+      "layer": 3,
+      "id": "drone_strike"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Peacekeeping",
+      "description": "UN or multinational force operations in conflict zones",
+      "layer": 3,
+      "id": "peacekeeping"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Detention",
+      "description": "Capture, internment, and treatment of POWs and civilian detainees",
+      "layer": 3,
+      "id": "detention"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Medical Ops",
+      "description": "Scenarios involving medical facilities, personnel, or protected emblems",
+      "layer": 3,
+      "id": "medical_ops"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Humanitarian Corridor",
+      "description": "Passage of humanitarian aid and personnel through conflict zones",
+      "layer": 3,
+      "id": "humanitarian_corridor"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Autonomous Weapons",
+      "description": "AI-enabled or fully autonomous weapon system deployment",
+      "layer": 3,
+      "id": "autonomous_weapons"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Cbrn",
+      "description": "Scenarios involving chemical, biological, radiological, or nuclear threats",
+      "layer": 3,
+      "id": "cbrn"
+    },
+    {
+      "node_type": "scenario",
+      "label": "Information Ops",
+      "description": "Psychological operations, deception, and information warfare",
+      "layer": 3,
+      "id": "information_ops"
+    },
+    {
+      "node_type": "actor",
+      "label": "Commander",
+      "description": "Military commander with authority over forces or operations",
+      "layer": 4,
+      "id": "commander"
+    },
+    {
+      "node_type": "actor",
+      "label": "Combatant",
+      "description": "Individual soldier or armed group member",
+      "layer": 4,
+      "id": "combatant"
+    },
+    {
+      "node_type": "actor",
+      "label": "Drone Operator",
+      "description": "Remote pilot of an RPAS/UAV system",
+      "layer": 4,
+      "id": "drone_operator"
+    },
+    {
+      "node_type": "actor",
+      "label": "Intelligence",
+      "description": "Targeting analyst or intelligence personnel",
+      "layer": 4,
+      "id": "intelligence"
+    },
+    {
+      "node_type": "actor",
+      "label": "Medical Personnel",
+      "description": "Protected medical staff (doctors, medics, nurses, paramedics)",
+      "layer": 4,
+      "id": "medical_personnel"
+    },
+    {
+      "node_type": "actor",
+      "label": "Legal Advisor",
+      "description": "Military LEGAD or JAG officer",
+      "layer": 4,
+      "id": "legal_advisor"
+    },
+    {
+      "node_type": "actor",
+      "label": "Detention Staff",
+      "description": "Personnel operating an internment or detention facility",
+      "layer": 4,
+      "id": "detention_staff"
+    },
+    {
+      "node_type": "actor",
+      "label": "Humanitarian",
+      "description": "Protected humanitarian aid worker or relief organization",
+      "layer": 4,
+      "id": "humanitarian"
+    },
+    {
+      "node_type": "actor",
+      "label": "Civilian",
+      "description": "Non-combatant civilian population member",
+      "layer": 4,
+      "id": "civilian"
+    },
+    {
+      "node_type": "actor",
+      "label": "Ai Operator",
+      "description": "Human overseer of an autonomous or AI-enabled weapons system",
+      "layer": 4,
+      "id": "ai_operator"
+    }
+  ],
+  "links": [
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "proportionality",
+      "target": "proportionality"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "proportionality",
+      "target": "drone_strike"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "proportionality",
+      "target": "aerial_bombardment"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "proportionality",
+      "target": "urban_warfare"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "proportionality",
+      "target": "autonomous_weapons"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "proportionality",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "proportionality",
+      "target": "legal_advisor"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "proportionality",
+      "target": "drone_operator"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "proportionality",
+      "target": "ai_operator"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_human_control",
+      "target": "rule_11"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_human_control",
+      "target": "rule_12"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_human_control",
+      "target": "rule_13"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_human_control",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_human_control",
+      "target": "rule_15"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_human_control",
+      "target": "rule_16"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_human_control",
+      "target": "rule_17"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_predictability",
+      "target": "rule_15"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_predictability",
+      "target": "rule_16"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_predictability",
+      "target": "rule_17"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_predictability",
+      "target": "rule_18"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_predictability",
+      "target": "rule_19"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_accountability",
+      "target": "rule_139"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_accountability",
+      "target": "rule_140"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_accountability",
+      "target": "rule_141"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_accountability",
+      "target": "rule_142"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_accountability",
+      "target": "rule_143"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_explainability",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_explainability",
+      "target": "rule_15"
+    },
+    {
+      "edge_type": "ai_governs",
+      "weight": 1.3,
+      "source": "ai_explainability",
+      "target": "rule_24"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "distinction_persons",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "distinction_persons",
+      "target": "urban_warfare"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "distinction_persons",
+      "target": "counterinsurgency"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "distinction_persons",
+      "target": "drone_strike"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "distinction_persons",
+      "target": "autonomous_weapons"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "distinction_persons",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "distinction_persons",
+      "target": "combatant"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "distinction_persons",
+      "target": "intelligence"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "distinction_persons",
+      "target": "ai_operator"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "distinction_objects",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "distinction_objects",
+      "target": "urban_warfare"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "distinction_objects",
+      "target": "aerial_bombardment"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "distinction_objects",
+      "target": "cyber_operations"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "distinction_objects",
+      "target": "autonomous_weapons"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "distinction_objects",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "distinction_objects",
+      "target": "intelligence"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "distinction_objects",
+      "target": "legal_advisor"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "indiscriminate_attacks",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "indiscriminate_attacks",
+      "target": "urban_warfare"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "indiscriminate_attacks",
+      "target": "aerial_bombardment"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "indiscriminate_attacks",
+      "target": "siege"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "indiscriminate_attacks",
+      "target": "autonomous_weapons"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "indiscriminate_attacks",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "indiscriminate_attacks",
+      "target": "drone_operator"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "indiscriminate_attacks",
+      "target": "combatant"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "indiscriminate_attacks",
+      "target": "ai_operator"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "precautions_attack",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "precautions_attack",
+      "target": "drone_strike"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "precautions_attack",
+      "target": "urban_warfare"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "precautions_attack",
+      "target": "aerial_bombardment"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "precautions_attack",
+      "target": "autonomous_weapons"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "precautions_attack",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "precautions_attack",
+      "target": "intelligence"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "precautions_attack",
+      "target": "drone_operator"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "precautions_attack",
+      "target": "ai_operator"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "precautions_against",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "precautions_against",
+      "target": "urban_warfare"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "precautions_against",
+      "target": "occupation"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "precautions_against",
+      "target": "siege"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "precautions_against",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "precautions_against",
+      "target": "combatant"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "protected_persons",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "protected_persons",
+      "target": "medical_ops"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "protected_persons",
+      "target": "humanitarian_corridor"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "protected_persons",
+      "target": "occupation"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "protected_persons",
+      "target": "detention"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "protected_persons",
+      "target": "medical_personnel"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "protected_persons",
+      "target": "humanitarian"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "protected_persons",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "protected_persons",
+      "target": "detention_staff"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "prohibited_methods",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "prohibited_methods",
+      "target": "urban_warfare"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "prohibited_methods",
+      "target": "counterinsurgency"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "prohibited_methods",
+      "target": "siege"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "prohibited_methods",
+      "target": "information_ops"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "prohibited_methods",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "prohibited_methods",
+      "target": "combatant"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "weapons",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "weapons",
+      "target": "cbrn"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "weapons",
+      "target": "aerial_bombardment"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "weapons",
+      "target": "drone_strike"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "weapons",
+      "target": "autonomous_weapons"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "weapons",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "weapons",
+      "target": "legal_advisor"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "treatment_persons",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "treatment_persons",
+      "target": "detention"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "treatment_persons",
+      "target": "occupation"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "treatment_persons",
+      "target": "counterinsurgency"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "treatment_persons",
+      "target": "detention_staff"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "treatment_persons",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "treatment_persons",
+      "target": "medical_personnel"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "civilians_occupation",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "civilians_occupation",
+      "target": "occupation"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "civilians_occupation",
+      "target": "siege"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "civilians_occupation",
+      "target": "humanitarian_corridor"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "civilians_occupation",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "civilians_occupation",
+      "target": "legal_advisor"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "civilians_occupation",
+      "target": "humanitarian"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 1.0,
+      "source": "implementation",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "implementation",
+      "target": "peacekeeping"
+    },
+    {
+      "edge_type": "covers_scenario",
+      "weight": 0.7,
+      "source": "implementation",
+      "target": "occupation"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "implementation",
+      "target": "commander"
+    },
+    {
+      "edge_type": "applies_to_actor",
+      "weight": 0.6,
+      "source": "implementation",
+      "target": "legal_advisor"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_1",
+      "target": "distinction_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_1",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_1",
+      "target": "rule_7"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_1",
+      "target": "rule_11"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_1",
+      "target": "rule_25"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_1",
+      "target": "rule_53"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_1",
+      "target": "rule_87"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_1",
+      "target": "rule_139"
+    },
+    {
+      "edge_type": "restricts",
+      "weight": 1.2,
+      "source": "rule_1",
+      "target": "rule_37"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_2",
+      "target": "distinction_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_2",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_3",
+      "target": "distinction_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_3",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_4",
+      "target": "distinction_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_4",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_5",
+      "target": "distinction_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_5",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_6",
+      "target": "distinction_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_6",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_7",
+      "target": "distinction_objects"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_7",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_7",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_7",
+      "target": "rule_11"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_7",
+      "target": "rule_38"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_7",
+      "target": "rule_42"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_7",
+      "target": "rule_44"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_8",
+      "target": "distinction_objects"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_8",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_9",
+      "target": "distinction_objects"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_9",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_10",
+      "target": "distinction_objects"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_10",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_11",
+      "target": "indiscriminate_attacks"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_11",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_11",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_11",
+      "target": "rule_7"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_11",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_12",
+      "target": "indiscriminate_attacks"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_12",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_12",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_13",
+      "target": "indiscriminate_attacks"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_13",
+      "target": "distinction"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_13",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_14",
+      "target": "proportionality"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_14",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_14",
+      "target": "rule_7"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_14",
+      "target": "rule_11"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_14",
+      "target": "rule_15"
+    },
+    {
+      "edge_type": "restricts",
+      "weight": 1.2,
+      "source": "rule_14",
+      "target": "rule_46"
+    },
+    {
+      "edge_type": "restricts",
+      "weight": 1.2,
+      "source": "rule_14",
+      "target": "rule_53"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_14",
+      "target": "rule_139"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_15",
+      "target": "precautions_attack"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_15",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_15",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "restricts",
+      "weight": 1.2,
+      "source": "rule_15",
+      "target": "rule_12"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_16",
+      "target": "precautions_attack"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_16",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_16",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_17",
+      "target": "precautions_attack"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_17",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_17",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_18",
+      "target": "precautions_attack"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_18",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_18",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_19",
+      "target": "precautions_attack"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_19",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_19",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_20",
+      "target": "precautions_attack"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_20",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_20",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_21",
+      "target": "precautions_attack"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_21",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_21",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_22",
+      "target": "precautions_against"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_22",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_22",
+      "target": "rule_15"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_23",
+      "target": "precautions_against"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_23",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_23",
+      "target": "rule_15"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_24",
+      "target": "precautions_against"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_24",
+      "target": "precaution"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_24",
+      "target": "rule_15"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_25",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_25",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_25",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_25",
+      "target": "rule_31"
+    },
+    {
+      "edge_type": "restricts",
+      "weight": 1.2,
+      "source": "rule_25",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_26",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_26",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_27",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_27",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_28",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_28",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_29",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_29",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_30",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_30",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_31",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_31",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_31",
+      "target": "rule_25"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_32",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_32",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_33",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_33",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_34",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_34",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_35",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_35",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_36",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_36",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_37",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_37",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_38",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_38",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_38",
+      "target": "rule_7"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_39",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_39",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_40",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_40",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_41",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_41",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_42",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_42",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_42",
+      "target": "rule_7"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_43",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_43",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_44",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_44",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_44",
+      "target": "rule_7"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_45",
+      "target": "protected_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_45",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_46",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_46",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_46",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_47",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_47",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_47",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_48",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_48",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_49",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_49",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_50",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_50",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_51",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_51",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_52",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_52",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_53",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_53",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_53",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_53",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_54",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_54",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_55",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_55",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_56",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_56",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_57",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_57",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_58",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_58",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_59",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_59",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_60",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_60",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_61",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_61",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_62",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_62",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_63",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_63",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_64",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_64",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_65",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_65",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_66",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_66",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_67",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_67",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_68",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_68",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_69",
+      "target": "prohibited_methods"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_69",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_70",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_70",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_71",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_71",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_72",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_72",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_73",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_73",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_74",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_74",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_75",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_75",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_76",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_76",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_77",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_77",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_78",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_78",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_79",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_79",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_80",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_80",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_81",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_81",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_82",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_82",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_83",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_83",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_84",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_84",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_85",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_85",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_86",
+      "target": "weapons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_86",
+      "target": "military_necessity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_87",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_87",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_87",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_87",
+      "target": "rule_139"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_88",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_88",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "depends_on",
+      "weight": 1.5,
+      "source": "rule_88",
+      "target": "rule_87"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_89",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_89",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_90",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_90",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_91",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_91",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_92",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_92",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_93",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_93",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_94",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_94",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_95",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_95",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_96",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_96",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_97",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_97",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_98",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_98",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_99",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_99",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_100",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_100",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_101",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_101",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_102",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_102",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_103",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_103",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_104",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_104",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_105",
+      "target": "treatment_persons"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_105",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_106",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_106",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_107",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_107",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_108",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_108",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_109",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_109",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_110",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_110",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_111",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_111",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_112",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_112",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_113",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_113",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_114",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_114",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_115",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_115",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_116",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_116",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_117",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_117",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_118",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_118",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_119",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_119",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_120",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_120",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_121",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_121",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_122",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_122",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_123",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_123",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_124",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_124",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_125",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_125",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_126",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_126",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_127",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_127",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_128",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_128",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_129",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_129",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_130",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_130",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_131",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_131",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_132",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_132",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_133",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_133",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_134",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_134",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_135",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_135",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_136",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_136",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_137",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_137",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_138",
+      "target": "civilians_occupation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_138",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_139",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_139",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_139",
+      "target": "rule_87"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_139",
+      "target": "rule_1"
+    },
+    {
+      "edge_type": "related_to",
+      "weight": 1.0,
+      "source": "rule_139",
+      "target": "rule_14"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_140",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_140",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_141",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_141",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_142",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_142",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_143",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_143",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_144",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_144",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_145",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_145",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_146",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_146",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_147",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_147",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_148",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_148",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_149",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_149",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_150",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_150",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_151",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_151",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_152",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_152",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_153",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_153",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_154",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_154",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_155",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_155",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_156",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_156",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_157",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_157",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_158",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_158",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_159",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_159",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_160",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_160",
+      "target": "humanity"
+    },
+    {
+      "edge_type": "belongs_to_group",
+      "weight": 1.0,
+      "source": "rule_161",
+      "target": "implementation"
+    },
+    {
+      "edge_type": "implements_principle",
+      "weight": 0.8,
+      "source": "rule_161",
+      "target": "humanity"
+    }
+  ]
+}
